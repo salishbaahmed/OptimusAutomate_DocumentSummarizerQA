@@ -18,7 +18,7 @@ from utils.embeddings import search_faiss_index
 LLM_MODEL: str = "gpt-4o-mini"
 LLM_BASE_URL: str | None = None  # None → default OpenAI endpoint
 # Examples for other providers:
-#   LLM_BASE_URL = "https://api.groq.com/openai/v1"   ; LLM_MODEL = "llama-3.3-70b-versatile"
+#   LLM_BASE_URL = "https://api.groq.com/openai/v1"   ; LLM_MODEL = "openai/gpt-oss-120b"
 #   LLM_BASE_URL = "https://generativelanguage.googleapis.com/v1beta/openai/"  ; LLM_MODEL = "gemini-2.0-flash"
 
 # Summarization parameters

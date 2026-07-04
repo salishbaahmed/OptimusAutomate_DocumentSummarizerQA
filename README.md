@@ -133,7 +133,7 @@ The second question should return a clear "I don't see this information in the d
 | PDF parsing | [PyMuPDF](https://pymupdf.readthedocs.io/) |
 | Embeddings | [Sentence-Transformers](https://www.sbert.net/) — `all-MiniLM-L6-v2`, runs locally |
 | Vector store | [FAISS](https://github.com/facebookresearch/faiss) (in-memory, per session) |
-| LLM | [Groq API](https://groq.com/) — `llama-3.3-70b-versatile` |
+| LLM | [Groq API](https://groq.com/) — `openai/gpt-oss-120b` |
 | Environment config | [python-dotenv](https://pypi.org/project/python-dotenv/) |
 
 ---

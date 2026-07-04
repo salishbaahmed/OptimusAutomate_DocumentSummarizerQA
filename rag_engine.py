@@ -7,7 +7,7 @@ Handles:
 - Custom recursive character/word-based chunking with page number tracking.
 - Local sentence-transformers embeddings with cached model loading.
 - In-memory FAISS vector indexing with progress callback support.
-- Groq API integration (llama-3.3-70b-versatile) for direct & map-reduce summarization.
+- Groq API integration (openai/gpt-oss-120b) for direct & map-reduce summarization.
 - Groq API integration for strict Retrieval-Augmented Q&A.
 """
 
@@ -28,7 +28,7 @@ EMBEDDING_MODEL_NAME = "all-MiniLM-L6-v2"
 # ---------------------------------------------------------------------------
 # Groq LLM setup
 # ---------------------------------------------------------------------------
-GROQ_MODEL_NAME = "llama-3.3-70b-versatile"
+GROQ_MODEL_NAME = "openai/gpt-oss-120b"
 
 def get_groq_client() -> Groq:
     """
