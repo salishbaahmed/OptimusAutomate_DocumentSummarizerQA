@@ -2,7 +2,7 @@
 
 A Streamlit application that accepts PDF or text documents, generates AI summaries, and answers questions about the document using **RAG (Retrieval-Augmented Generation)** — grounding every answer in the actual document content instead of relying on the model's general knowledge.
 
-> Built for the **OptimusAutomate AI Automation Internship — Task 3: Document Summarizer & Q&A Bot**
+> Built for the **OptimusAutomate AI Automation Internship — Document Summarizer & Q&A Bot**
 
 <!-- Add screenshot here -->
 
